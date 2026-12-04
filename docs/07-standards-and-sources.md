@@ -4,22 +4,22 @@
 
 ## 一、可直接下载（12 份）
 
-原文不在本仓库分发，只给官方入口；下表「文件」列为本文整理时的本地文件名，仅供对号入座。
+原文不在本仓库分发，只给官方入口。
 
-| # | 文件 | 对应协议/格式 | 来源机构 | 地址 | 备注 |
-| --- | --- | --- | --- | --- | --- |
-| 01 | HJ212-2017_污染物在线监控系统数据传输标准.pdf | HJ 212-2017（环保在线数据传输） | 生态环境部（官网） | [打开](https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/other/qt/201706/W020220223593176860729.pdf) | 官方全文 PDF（71 页）。注意：HJ 212-2025 已发布，2026-01-01 起实施并替代 2017 版，届时需更新 |
-| 02 | Modbus_Application_Protocol_V1_1b3.pdf | Modbus 应用协议 V1.1b3 | Modbus Organization（经镜像站 ptzprotocols.com 获取，文档复制自 modbus.org 官方） | [打开](https://ptzprotocols.com/2%20Misc%20Protocols/Modbus/Modbus_Application_Protocol_V1_1b3.pdf) | modbus.org 官网现已改为注册后下载，直链失效，本次经镜像获取官方文档副本 |
-| 03 | Modbus_over_serial_line_V1_02.pdf | Modbus 串行链路规范 V1.02 | 同上（镜像官方文档） | [打开](https://ptzprotocols.com/2%20Misc%20Protocols/Modbus/Modbus_over_serial_line_V1_02.pdf) | RTU/ASCII 帧格式与串口实现指南 |
-| 04 | Modbus_Messaging_Implementation_Guide_V1_0b.pdf | Modbus TCP 实现指南 V1.0b | 同上（镜像官方文档） | [打开](https://ptzprotocols.com/2%20Misc%20Protocols/Modbus/Modbus_Messaging_Implementation_Guide_V1_0b.pdf) | TCP/IP 上的 Modbus 报文实现 |
-| 05 | Modbus_TCP_Security_v36.pdf | Modbus/TCP 安全规范 v36 | 同上（镜像官方文档） | [打开](https://ptzprotocols.com/2%20Misc%20Protocols/Modbus/MB-TCP-Security-v36_2021-07-30.pdf) | TLS 加密与证书相关安全扩展 |
-| 06 | JCAMP-DX_红外光谱交换协议_IUPAC.pdf | JCAMP-DX（光谱数据交换） | IUPAC 电子数据标准小组官网 jcamp-dx.org | [打开](http://www.jcamp-dx.org/protocols/dxir01.pdf) | 《JCAMP-DX 红外光谱计算机可读交换标准》全文 PDF |
-| 07 | NIST样例_苯_红外光谱.jdx | JCAMP-DX 真实样例（红外） | NIST Chemistry WebBook（官网） | [打开](https://webbook.nist.gov/cgi/cbook.cgi?JCAMP=C71432&Index=0&Type=IR) | 苯（CAS 71-43-2）气相红外光谱，可用于解析程序联调 |
-| 08 | NIST样例_苯_质谱.jdx | JCAMP-DX 真实样例（质谱） | NIST Chemistry WebBook（官网） | [打开](https://webbook.nist.gov/cgi/cbook.cgi?JCAMP=C71432&Index=0&Type=Mass) | 苯质谱数据，可用于解析程序联调 |
-| 09 | AnIML_core_schema_v0.90.xsd | AnIML 核心 Schema | AnIML 官方 GitHub（ASTM E13.15 工作组） | [打开](https://raw.githubusercontent.com/AnIML/schemas/master/animl-core.xsd) | 当前版本 0.90（草案），正式 1.0 需跟踪 ASTM 发布 |
-| 10 | AnIML_technique_schema_v0.90.xsd | AnIML 技术定义 Schema | 同上 | [打开](https://raw.githubusercontent.com/AnIML/schemas/master/animl-technique.xsd) | 技术定义文档（色谱/光谱等）的框架 Schema |
-| 11 | OPC_UA_LADS.NodeSet2.xml | OPC UA LADS 信息模型 | OPC Foundation 官方 GitHub UA-Nodeset 仓库 | [打开](https://raw.githubusercontent.com/OPCFoundation/UA-Nodeset/master/LADS/Opc.Ua.LADS.NodeSet2.xml) | 实验室与分析设备标准（LADS）节点集，MIT 许可 |
-| 12 | OPC_UA_LADS.Types.xsd | OPC UA LADS 数据类型 Schema | 同上 | [打开](https://raw.githubusercontent.com/OPCFoundation/UA-Nodeset/master/LADS/Opc.Ua.LADS.Types.xsd) | LADS 配套数据类型定义 |
+| # | 规范 | 来源机构 | 官方地址 | 备注 |
+| --- | --- | --- | --- | --- |
+| 01 | HJ 212-2017（环保在线数据传输） | 生态环境部（官网） | [打开](https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/other/qt/201706/W020220223593176860729.pdf) | 官方全文 PDF（71 页）。注意：HJ 212-2025 已发布，2026-01-01 起实施并替代 2017 版，届时需更新 |
+| 02 | Modbus 应用协议 V1.1b3 | Modbus Organization | [打开](https://ptzprotocols.com/2%20Misc%20Protocols/Modbus/Modbus_Application_Protocol_V1_1b3.pdf) | modbus.org 官网现已改为注册后下载，直链失效，本次经镜像获取官方文档副本 |
+| 03 | Modbus 串行链路规范 V1.02 | 同上（镜像官方文档） | [打开](https://ptzprotocols.com/2%20Misc%20Protocols/Modbus/Modbus_over_serial_line_V1_02.pdf) | RTU/ASCII 帧格式与串口实现指南 |
+| 04 | Modbus TCP 实现指南 V1.0b | 同上（镜像官方文档） | [打开](https://ptzprotocols.com/2%20Misc%20Protocols/Modbus/Modbus_Messaging_Implementation_Guide_V1_0b.pdf) | TCP/IP 上的 Modbus 报文实现 |
+| 05 | Modbus/TCP 安全规范 v36 | 同上（镜像官方文档） | [打开](https://ptzprotocols.com/2%20Misc%20Protocols/Modbus/MB-TCP-Security-v36_2021-07-30.pdf) | TLS 加密与证书相关安全扩展 |
+| 06 | JCAMP-DX（光谱数据交换） | IUPAC 电子数据标准小组官网 jcamp-dx.org | [打开](http://www.jcamp-dx.org/protocols/dxir01.pdf) | 《JCAMP-DX 红外光谱计算机可读交换标准》全文 PDF |
+| 07 | JCAMP-DX 真实样例（红外） | NIST Chemistry WebBook（官网） | [打开](https://webbook.nist.gov/cgi/cbook.cgi?JCAMP=C71432&Index=0&Type=IR) | 苯（CAS 71-43-2）气相红外光谱，可用于解析程序联调 |
+| 08 | JCAMP-DX 真实样例（质谱） | NIST Chemistry WebBook（官网） | [打开](https://webbook.nist.gov/cgi/cbook.cgi?JCAMP=C71432&Index=0&Type=Mass) | 苯质谱数据，可用于解析程序联调 |
+| 09 | AnIML 核心 Schema | AnIML 官方 GitHub（ASTM E13.15 工作组） | [打开](https://raw.githubusercontent.com/AnIML/schemas/master/animl-core.xsd) | 当前版本 0.90（草案），正式 1.0 需跟踪 ASTM 发布 |
+| 10 | AnIML 技术定义 Schema | 同上 | [打开](https://raw.githubusercontent.com/AnIML/schemas/master/animl-technique.xsd) | 技术定义文档（色谱/光谱等）的框架 Schema |
+| 11 | OPC UA LADS 信息模型 | OPC Foundation 官方 GitHub UA-Nodeset 仓库 | [打开](https://raw.githubusercontent.com/OPCFoundation/UA-Nodeset/master/LADS/Opc.Ua.LADS.NodeSet2.xml) | 实验室与分析设备标准（LADS）节点集，MIT 许可 |
+| 12 | OPC UA LADS 数据类型 Schema | 同上 | [打开](https://raw.githubusercontent.com/OPCFoundation/UA-Nodeset/master/LADS/Opc.Ua.LADS.Types.xsd) | LADS 配套数据类型定义 |
 
 ## 二、需注册、付费或商务授权（6 份）
 
