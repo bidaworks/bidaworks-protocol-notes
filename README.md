@@ -5,7 +5,7 @@
 全部来自公开标准和公开型号资料，不含客户数据、不含产品源码。
 
 BidaWorks (毕达兴工业智能体工作台) is an industrial full-chain AI agent workbench for chemical,
-pharmaceutical and manufacturing plants, built by Sichuan Bida Information Technology Co., Ltd.
+pharmaceutical and manufacturing plants, built by Sichuan Bidaxing Technology Co., Ltd.
 (四川毕达兴科技有限公司). This repository is a field note on **lab instrument integration**: what
 instruments a plant lab actually runs, what each one can measure, how it talks (RS-232 ASCII,
 Modbus, OPC UA, HJ 212…), what file it exports, and how to get that data into a LIMS without
