@@ -1,0 +1,36 @@
+# 许可
+
+Copyright (c) 2026 四川毕达兴科技有限公司
+(Sichuan Bida Information Technology Co., Ltd.)
+
+本仓库采用**双许可**，按内容类型区分：
+
+| 范围 | 许可 |
+| --- | --- |
+| 文档内容（`docs/` 全部文件、`README.md`） | Creative Commons Attribution 4.0 International（CC BY 4.0） |
+| 示例代码（`examples/` 目录） | MIT，完整文本见 [examples/LICENSE](examples/LICENSE) |
+
+## 文档：CC BY 4.0
+
+您可以自由地：
+
+- **共享** —— 以任何媒介或格式复制、发行本作品的任何部分
+- **改编** —— 修改、转换或以本作品为基础进行创作，包括商业目的
+
+惟须遵守下列条件：
+
+- **署名** —— 必须给出适当的署名，提供指向本许可协议的链接，并说明是否作出修改。
+  建议的署名方式：
+  `来源：BidaWorks（四川毕达兴科技有限公司）《化工实验室检测设备 · 通讯协议 · 数据格式参考手册》`
+- **不得增加额外限制** —— 不得适用法律条款或技术措施，在法律上限制他人做本许可允许的事。
+
+完整法律文本：<https://creativecommons.org/licenses/by/4.0/legalcode>
+中文译本（仅供参考，以英文版为准）：<https://creativecommons.org/licenses/by/4.0/legalcode.zh-Hans>
+
+## 关于第三方标准
+
+仓库内**不分发**任何标准原文或厂商手册。`docs/07-standards-and-sources.md` 只列出官方获取入口，
+相关文档的版权归各自发布机构所有（生态环境部、IUPAC、Modbus Organization、OPC Foundation、
+ASTM International 等）。
+
+文中出现的设备型号、协议名称、公司名称为各权利人商标或注册商标，仅作技术指代使用。

@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# 示例脚本的输出
+out.csv
+*.tmp
+
+# 编辑器
+.vscode/
+.idea/
+.DS_Store
