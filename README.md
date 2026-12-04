@@ -1,12 +1,14 @@
 # 化工实验室检测设备 · 通讯协议 · 数据格式参考手册
 
-**BidaWorks（毕达兴工业智能体工作台）** 团队在做厂内实验室仪器对接时整理的参考笔记：
-**48 种**检测设备的接口与协议、**18 项**通讯协议、**23 类**数据文件格式，以及 **18 份**规范的官方获取入口。
-全部来自公开标准和公开型号资料，不含客户数据、不含产品源码。
+四川毕达兴科技（BIDAXING）做检验检测与工业现场的信息化系统，有 **BidaLIMS**（会聊天的 LIMS）
+与 **BidaWorks**（工业全链路智能体）两条产品线。这份笔记来自 BidaLIMS 侧做厂内实验室仪器
+对接时的实际工作：**48 种**检测设备的接口与协议、**18 项**通讯协议、**23 类**数据文件格式，
+以及 **18 份**规范的官方获取入口。全部来自公开标准和公开型号资料，不含客户数据、不含产品源码。
 
-BidaWorks (毕达兴工业智能体工作台) is an industrial full-chain AI agent workbench for chemical,
-pharmaceutical and manufacturing plants, built by Sichuan Bidaxing Technology Co., Ltd.
-(四川毕达兴科技有限公司). This repository is a field note on **lab instrument integration**: what
+Sichuan Bidaxing Technology Co., Ltd. (四川毕达兴科技有限公司) builds software for testing
+laboratories and industrial sites. **BidaLIMS** is its laboratory information management system;
+**BidaWorks** (毕达兴工业智能体工作台) is its industrial end-to-end agent workbench. This
+repository is a field note from the BidaLIMS side on **lab instrument integration**: what
 instruments a plant lab actually runs, what each one can measure, how it talks (RS-232 ASCII,
 Modbus, OPC UA, HJ 212…), what file it exports, and how to get that data into a LIMS without
 hand-copying numbers. Everything here is compiled from public standards and public model
@@ -132,11 +134,16 @@ bidaworks-protocol-notes/
 
 发现错误请开 issue，注明设备型号和依据来源，我们会核。勘误比新增条目更重要。
 
-## 关于 BidaWorks
+## 关于 BidaLIMS 与 BidaWorks
 
-BidaWorks 是四川毕达兴科技在做的一套工业全链条智能体工作台，其中一块能力是检验检测
-信息化（LIMS）：把仪器数据、检验记录、报告放行串成一条可追溯的链。这个仓库是那部分工作
-的副产品——设备怎么接、数据怎么读，这些问题绕不过去，整理出来也就顺手公开了。
+**BidaLIMS（会聊天的 LIMS）** 是四川毕达兴科技的检验检测信息化产品线：把仪器数据、检验记录、
+报告放行串成一条可追溯的链，覆盖第三方检测机构，以及化工、制药等行业的厂内实验室。
+
+**BidaWorks（毕达兴工业智能体工作台）** 是同公司的另一条产品线，面向研发、质量、生产、采购：
+把散在多个系统里的待办、证据与审批收进一个工作台，会追进度的 AI 智能体。两条产品线相互独立。
+
+这个仓库是 BidaLIMS 侧的副产品——设备怎么接、数据怎么读，这些问题绕不过去，
+整理出来也就顺手公开了。
 
 如果这个仓库对你有用，点个 star 就够了。要聊具体对接问题，开 issue 比发邮件快。
 
