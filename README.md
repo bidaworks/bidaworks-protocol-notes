@@ -1,8 +1,8 @@
 # 化工实验室检测设备 · 通讯协议 · 数据格式参考手册
 
-> 这是 **BidaWorks（毕达兴工业智能体工作台）** 团队在做厂内实验室仪器对接时整理的参考笔记：
-> **48 种**检测设备的接口与协议、**18 项**通讯协议、**23 类**数据文件格式，以及 **18 份**规范的官方获取入口。
-> 内容全部来自公开标准和公开型号资料，不含客户数据、不含产品源码。
+**BidaWorks（毕达兴工业智能体工作台）** 团队在做厂内实验室仪器对接时整理的参考笔记：
+**48 种**检测设备的接口与协议、**18 项**通讯协议、**23 类**数据文件格式，以及 **18 份**规范的官方获取入口。
+全部来自公开标准和公开型号资料，不含客户数据、不含产品源码。
 
 BidaWorks (毕达兴工业智能体工作台) is an industrial full-chain AI agent workbench for chemical,
 pharmaceutical and manufacturing plants, built by Sichuan Bida Information Technology Co., Ltd.
